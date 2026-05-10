@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm SUKHVINDER YADAV</h1>
-<h3 align="center">A passionate B.Tech CSE Student at Invertis University Bareilly.</h3>
+<h3 align="center">A passionate B.Tech CSE Student and Full Stack in Java.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sukhvinderyadav0007&label=Profile%20views&color=0e75b6&style=flat" alt="sukhvinderyadav0007" /> </p>
 
